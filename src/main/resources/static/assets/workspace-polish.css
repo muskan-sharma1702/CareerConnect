@@ -1,0 +1,41 @@
+.dashboard .dash-main {
+    padding-block: clamp(20px, 3vw, 42px);
+}
+.dashboard .dash-header {
+    border-bottom-color: #dce3f0;
+    min-height: 68px;
+}
+.dashboard .dash-main .section-head {
+    margin-bottom: 22px;
+}
+.dashboard .dash-main .section-head p {
+    max-width: 640px;
+}
+.dashboard .dash-main .card {
+    border-radius: 15px;
+    box-shadow: 0 6px 24px #17213e0a;
+}
+.dashboard .sidebar nav a {
+    transition: background-color .18s ease, color .18s ease;
+}
+.dashboard .sidebar nav a:focus-visible {
+    outline-offset: -3px;
+}
+.dashboard .sidebar nav a[aria-current="page"] {
+    box-shadow: inset 3px 0 #a5b4fc;
+}
+.student-workspace .student-hero {
+    background: linear-gradient(120deg, #252359 12%, #372f7d);
+}
+.student-workspace .student-columns, .recruiter-workspace .recruitment-overview {
+    align-items: start;
+}
+.recruiter-workspace .recruitment-panel h2, .admin-workspace .admin-card h2 {
+    letter-spacing: -.02em;
+}
+.admin-workspace .dash-header { border-bottom-color: var(--admin-edge); }
+.admin-workspace .dash-main .admin-stat-icon { background: #3a3670; color: #d9dafe; }
+@media (max-width: 540px) {
+    .dashboard .dash-main { padding-inline: 13px; }
+    .dashboard .dash-main .section-head { align-items: flex-start; gap: 10px; }
+}

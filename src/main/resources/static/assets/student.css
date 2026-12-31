@@ -1,0 +1,392 @@
+.student-workspace .dashboard {
+    grid-template-columns: 218px minmax(0, 1fr);
+    background: #f5f7fc;
+}
+
+.student-workspace .sidebar {
+    padding: 24px 15px;
+    border-right: 1px solid #24324d;
+}
+
+.student-workspace .sidebar nav a {
+    min-height: 46px;
+    border: 1px solid transparent;
+}
+
+.student-workspace .sidebar nav a[aria-current] {
+    background: #293466;
+    border-color: #414f83;
+}
+
+.student-workspace .dash-header {
+    min-height: 65px;
+}
+
+.student-workspace .identity {
+    margin-left: 0;
+}
+
+.student-workspace .avatar {
+    position: relative;
+    overflow: hidden;
+}
+
+.student-workspace .avatar img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-fit: cover;
+}
+
+.student-bell {
+    position: relative;
+    display: grid;
+    margin-left: auto;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fff;
+    color: #312e81;
+}
+
+.student-bell:hover {
+    background: #eef2ff;
+}
+
+.bell-shape {
+    position: relative;
+    width: 15px;
+    height: 15px;
+    border: 2px solid currentColor;
+    border-radius: 8px 8px 4px 4px;
+}
+
+.bell-shape::after {
+    content: "";
+    width: 5px;
+    height: 2px;
+    position: absolute;
+    bottom: -5px;
+    left: 3px;
+    background: currentColor;
+    border-radius: 10px;
+}
+
+.student-bell small {
+    position: absolute;
+    right: -5px;
+    top: -6px;
+    min-width: 17px;
+    padding-inline: 3px;
+    border-radius: 10px;
+    color: #fff;
+    background: var(--indigo);
+    font-size: .68rem;
+    font-weight: 800;
+    line-height: 17px;
+}
+
+.student-overview,
+.student-stack {
+    display: grid;
+    align-content: start;
+    gap: 18px;
+    min-width: 0;
+}
+
+.student-top,
+.student-columns {
+    display: grid;
+    gap: 18px;
+}
+
+.student-top {
+    grid-template-columns: minmax(0, 1fr) minmax(230px, .43fr);
+}
+
+.student-columns {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+
+.student-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #252663;
+    padding: clamp(23px, 4vw, 37px);
+    color: #fff;
+    border-radius: var(--radius);
+}
+
+.student-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 280px;
+    height: 280px;
+    right: -60px;
+    top: -85px;
+    border: 1px solid #a5b4fc57;
+    border-radius: 50%;
+    box-shadow: 0 0 0 24px #a5b4fc1c, 0 0 0 49px #a5b4fc0e;
+}
+
+.student-hero h1,
+.student-hero .eyebrow {
+    color: white;
+}
+
+.student-hero p {
+    color: #e0e7ff;
+    max-width: 405px;
+}
+
+.student-hero .actions {
+    margin-top: 18px;
+}
+
+.student-hero-primary {
+    color: #3730a3;
+    background: #fff;
+}
+
+.student-overview h2,
+.student-workspace [data-portfolio] h2,
+.student-workspace [data-student-account] h2 {
+    font-size: 1.14rem;
+    margin-bottom: 4px;
+}
+
+.student-widget,
+.student-completion {
+    padding: clamp(15px, 2vw, 22px);
+}
+
+.student-completion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 11px;
+}
+
+.student-completion p {
+    font-size: .89rem;
+}
+
+.widget-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.widget-heading > strong {
+    color: #4338ca;
+    font-size: 1.14rem;
+    white-space: nowrap;
+}
+
+.widget-heading p {
+    font-size: .87rem;
+    margin: 0;
+}
+
+.widget-link {
+    flex-shrink: 0;
+    color: #4338ca;
+    font-size: .84rem;
+}
+
+.student-workspace progress {
+    width: 100%;
+    height: 10px;
+    accent-color: var(--indigo);
+    overflow: hidden;
+    border: 0;
+    border-radius: 20px;
+    background: #e0e7ff;
+}
+
+.student-workspace progress::-webkit-progress-bar {
+    background: #e0e7ff;
+}
+
+.student-workspace progress::-webkit-progress-value {
+    background: var(--indigo);
+    border-radius: 20px;
+}
+
+.student-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.student-stat {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 15px;
+}
+
+.student-stat p {
+    margin: 0;
+    font-size: .86rem;
+}
+
+.student-stat strong {
+    display: block;
+    font-size: clamp(1.15rem, 2.4vw, 1.85rem);
+    color: #312e81;
+}
+
+.student-stat .tile-icon {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.student-job,
+.student-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    overflow-wrap: anywhere;
+}
+
+.student-job {
+    padding: 12px;
+    background: #f8faff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-top: 9px;
+}
+
+.student-job h3 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.student-job p,
+.student-line p {
+    margin: 0 0 4px;
+    font-size: .86rem;
+}
+
+.student-job > button,
+.student-line > .badge {
+    flex-shrink: 0;
+}
+
+.student-line {
+    padding-block: 10px;
+    border-top: 1px solid var(--border);
+}
+
+.student-line:first-child {
+    border-top: 0;
+}
+
+.student-workspace .match {
+    color: #4338ca;
+    font-weight: 650;
+}
+
+.stage-chart {
+    display: grid;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.stage-row {
+    display: grid;
+    grid-template-columns: minmax(112px, 1.05fr) minmax(45px, 1.5fr) 25px;
+    align-items: center;
+    gap: 10px;
+    font-size: .82rem;
+}
+
+.stage-row strong {
+    text-align: right;
+}
+
+.student-quick {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.student-quick a {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    padding: 9px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: .83rem;
+}
+
+.student-quick a:hover {
+    background: #eef2ff;
+}
+
+.student-profile-photo {
+    width: 86px;
+    height: 86px;
+    border-radius: 18px;
+    object-fit: cover;
+}
+
+[data-student-account] {
+    margin-top: 16px;
+}
+
+[data-student-account] hr {
+    margin: 22px 0;
+    border: 0;
+    border-top: 1px solid var(--border);
+}
+
+.otp-controls p {
+    margin: 8px 0 0;
+    font-size: .87rem;
+    overflow-wrap: anywhere;
+}
+
+.otp-controls code {
+    display: block;
+    margin-top: 5px;
+    user-select: all;
+}
+
+@media (max-width: 1020px) {
+    .student-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .student-top {
+        grid-template-columns: 1fr;
+    }
+
+    .student-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 420px) {
+    .student-job,
+    .student-line {
+        flex-wrap: wrap;
+    }
+
+    .student-stat .tile-icon {
+        min-width: 28px;
+        width: 28px;
+        height: 28px;
+    }
+}

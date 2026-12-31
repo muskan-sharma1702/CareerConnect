@@ -1,0 +1,60 @@
+@base = http://localhost:8080
+@studentEmail = student@example.test
+@studentPassword = replace-with-your-local-demo-password
+@studentCode = 000000
+@jobId = 1
+
+### Retrieve a CSRF token. REST Client needs to retain the session cookie.
+# @name guestCsrf
+GET {{base}}/api/auth/csrf
+
+### Request a local OTP. Open the file named in the response and set @studentCode.
+POST {{base}}/api/auth/register/student/otp
+Content-Type: application/json
+X-CSRF-TOKEN: {{guestCsrf.response.body.$.token}}
+
+{"email": "{{studentEmail}}"}
+
+### Register a student in the same REST Client session.
+POST {{base}}/api/auth/register/student
+Content-Type: application/json
+X-CSRF-TOKEN: {{guestCsrf.response.body.$.token}}
+
+{
+  "name": "Example Student",
+  "email": "{{studentEmail}}",
+  "password": "{{studentPassword}}",
+  "phone": "+91 90000 00000",
+  "code": "{{studentCode}}"
+}
+
+### Sign in. The response rotates the session and CSRF token.
+POST {{base}}/api/auth/login
+Content-Type: application/x-www-form-urlencoded
+X-CSRF-TOKEN: {{guestCsrf.response.body.$.token}}
+
+email={{studentEmail}}&password={{studentPassword}}
+
+### Check the active account.
+GET {{base}}/api/auth/me
+
+### Get a fresh token after sign-in.
+# @name sessionCsrf
+GET {{base}}/api/auth/csrf
+
+### Discover approved positions.
+GET {{base}}/api/jobs?location=Indore&employment=INTERNSHIP&page=0&size=12
+
+### Apply to an approved job matching @jobId.
+POST {{base}}/api/student/jobs/{{jobId}}/applications
+X-CSRF-TOKEN: {{sessionCsrf.response.body.$.token}}
+
+### Track applications.
+GET {{base}}/api/student/applications
+
+### Load the student dashboard.
+GET {{base}}/api/student/dashboard
+
+### End the session.
+POST {{base}}/api/auth/logout
+X-CSRF-TOKEN: {{sessionCsrf.response.body.$.token}}

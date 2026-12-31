@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0f172a">
+    <title>Early-career jobs and campus hiring | CareerConnect</title>
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/assets/product.css">
+    <script type="module" src="/assets/public-shell.js"></script>
+    <script type="module" src="/assets/public.js"></script>
+</head>
+<body class="product-site" data-page="home">
+    <site-navigation></site-navigation>
+    <main id="main-content">
+    <section class="product-hero">
+        <div class="wrap product-hero-grid">
+            <div class="product-intro">
+                <p class="eyebrow"><span></span> EARLY-CAREER JOBS &amp; CAMPUS HIRING</p>
+                <h1>Build a career<br>with <em>direction.</em></h1>
+                <p>Discover roles from verified employers, make your skills visible, and follow your applications from the first step to the final decision.</p>
+                <div class="actions"><a class="button primary" href="#opportunities">Explore opportunities <span aria-hidden="true">↗</span></a>
+                    <a class="button outline light" href="/register.html?role=recruiter">Hire early-career talent</a></div>
+                <a class="hero-student-link" href="/register.html?role=student">Create a student profile →</a>
+            </div>
+            <div class="product-demo" aria-label="Illustrated preview of the CareerConnect student workspace">
+                <div class="product-window">
+                    <header><span aria-hidden="true">◈</span><strong>CareerConnect</strong><span class="window-caption">Student workspace preview</span></header>
+                    <div class="product-window-content">
+                        <div class="preview-rail" aria-hidden="true"><span>▣</span><span>◇</span><span>↗</span><span>◎</span></div>
+                        <div class="preview-main"><p class="preview-kicker">CAREER WORKSPACE</p><h2>Find your next role</h2>
+                            <div class="preview-search"><span aria-hidden="true">⌕</span> Search by job title or location</div>
+                            <div class="preview-item"><span class="preview-icon">◇</span><div><strong>Explore opportunities</strong><small>Find roles that match your interests</small></div></div>
+                            <div class="preview-item"><span class="preview-icon mint">✓</span><div><strong>Check employer verification</strong><small>Apply to reviewed listings</small></div></div>
+                            <div class="preview-item"><span class="preview-icon gold">↗</span><div><strong>Follow application updates</strong><small>See each stage in your dashboard</small></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="preview-callout"><span class="preview-icon mint" aria-hidden="true">✓</span>
+                    <div><strong>Verified employers</strong><small>Identity reviewed before publishing</small></div></div>
+            </div>
+        </div>
+    </section>
+    <section class="wrap product-stats" aria-label="Live platform statistics">
+        <dl id="site-stats"><div><dt>Open opportunities</dt><dd data-stat="openJobs">—</dd></div>
+        <div><dt>Verified employers</dt><dd data-stat="verifiedEmployers">—</dd></div>
+        <div><dt>Employment types with open roles</dt><dd data-stat="employmentTypes">—</dd></div></dl>
+    </section>
+    <section class="wrap section" id="opportunities">
+        <header class="section-head"><div><p class="eyebrow">JOB DISCOVERY</p><h2>Find your next opportunity</h2>
+        <p>Search listings from verified employers that are accepting applications.</p></div></header>
+        <form class="product-search" id="opportunity-search" role="search">
+            <label>Job title<input name="title" maxlength="120" placeholder="e.g. Software Engineer"></label>
+            <label>Location<input name="location" maxlength="120" placeholder="e.g. Indore"></label>
+            <button class="button primary" type="submit">Search jobs</button>
+        </form>
+        <div class="job-grid" id="featured" aria-live="polite"><p class="loading">Loading opportunities…</p></div>
+    </section>
+    <section class="product-soft"><div class="wrap section">
+        <header class="section-head"><div><p class="eyebrow">HOW IT WORKS</p><h2>A clearer path from search to hire</h2></div></header>
+        <div class="feature-grid">
+            <article class="card feature"><span class="tile-icon" aria-hidden="true">◎</span><h3>Show your strengths</h3><p>Build a profile around your education, skills, projects, and experience.</p></article>
+            <article class="card feature"><span class="tile-icon" aria-hidden="true">◇</span><h3>Apply with confidence</h3><p>See the requirements, deadline, and employer details before you apply.</p></article>
+            <article class="card feature"><span class="tile-icon" aria-hidden="true">↗</span><h3>Stay in the loop</h3><p>Track progress, receive interview details, and keep application messages together.</p></article>
+        </div>
+    </div></section>
+    <section class="wrap section">
+        <header class="section-head"><div><p class="eyebrow">BUILT FOR BOTH SIDES</p><h2>One platform, two ways to get ahead</h2></div></header>
+        <div class="product-audience">
+            <article class="card"><span class="tile-icon" aria-hidden="true">◎</span><h3>For students</h3><p>Find early-career roles, share a profile that reflects your work, and track all your applications.</p>
+            <a href="/register.html?role=student">Get started as a student ↗</a></article>
+            <article class="card"><span class="tile-icon" aria-hidden="true">▣</span><h3>For recruiters</h3><p>Publish reviewed opportunities, organize applicants, and coordinate interviews from one workspace.</p>
+            <a href="/register.html?role=recruiter">Get started as a recruiter ↗</a></article>
+        </div>
+    </section>
+    <section class="wrap product-end"><div><h2>Ready for your next step?</h2><p>Explore how students and recruiters can use CareerConnect throughout the hiring process.</p></div>
+        <a class="button outline light" href="/achievements.html">Read success stories <span aria-hidden="true">↗</span></a></section>
+</main>
+    <site-footer></site-footer>
+    <dialog id="dialog"><div class="dialog-inner" id="dialog-content"></div></dialog>
+    <div id="toast" role="status" class="toast" hidden></div>
+</body>
+</html>

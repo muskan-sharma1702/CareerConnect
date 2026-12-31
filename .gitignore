@@ -1,0 +1,33 @@
+target/
+.env
+config.local.ps1
+.idea/
+*.log
+__pycache__/
+.careerconnect-local/
+desktop.ini
+*.clixml
+*.pyc
+*.pid
+.env.*
+!.env.example
+
+# Local API requests and credentials
+*.local.http
+*.private.env.json
+.vscode/settings.json
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.my.cnf
+
+# Local test state and generated tooling
+workflow-state.json
+browser-accounts.txt
+/.github/modernize/.runtime/
